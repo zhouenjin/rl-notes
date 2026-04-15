@@ -1,0 +1,13 @@
+# OS files
+Thumbs.db
+.DS_Store
+
+# Obsidian local workspace/cache
+.obsidian/workspace*.json
+.obsidian/cache/
+.obsidian/graph.json
+
+# Editor temp files
+*.tmp
+*.temp
+*.bak

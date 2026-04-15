@@ -51,3 +51,11 @@
 - 笔记主要为个人学习整理，排版优先适配 Obsidian。
 - 仓库中的双链 `[[...]]` 主要服务于 Obsidian 内部跳转。
 - GitHub 中建议从 [强化学习算法全景](./强化学习算法全景.md) 开始阅读。
+
+## License
+
+本仓库内容采用 [CC BY-NC 4.0](https://creativecommons.org/licenses/by-nc/4.0/) 许可协议：
+
+- 允许转载、分享、改编
+- 需要保留署名
+- 不允许商业使用
